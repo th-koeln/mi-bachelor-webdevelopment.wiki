@@ -9,4 +9,5 @@ In der Wahrnehmung der MI-Studierenden und Studierenden anderer Informatik Studi
 ---
 ## Genese
 
-[Modulbeschreibung Modulhandbuch MI](https://github.com/th-koeln/mi-bachelor-webdevelopment/wiki/Modulbeschreibung---konzept-v1.0)
+- [Aufschlag von Kristian und Christian 01.2019](https://github.com/th-koeln/mi-bachelor-webdevelopment/issues/1)
+- [Modulbeschreibung Modulhandbuch MI](https://github.com/th-koeln/mi-bachelor-webdevelopment/wiki/Modulbeschreibung---konzept-v1.0)
