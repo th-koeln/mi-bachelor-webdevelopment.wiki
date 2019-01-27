@@ -1,43 +1,9 @@
-## Angestrebte Lernergebnisse
+Hier mal kurz meine (cn) Leitlinie/ Vorstellung zum Modul:
 
-Die Studierenden:
+Ich denke WD wäre eine gute Plattform den Studierenden mit Lust und Interesse (und idealerweise Vorkenntnissen) am Themenfeld zu ermöglichen sich hier tatsächlich zu vertiefen und sie auf eine gewisses Professionalitätsniveau zu heben. Darauf ausgerichtet wäre es wichtig den inhaltlichen Korridor nicht zu breit zu machen, um nicht zu viele Themen anzureißen, sondern ein eher schmales Themenfeld intensiv zu bearbeiten.
 
-- kennen ausgewählte Methoden und Frameworks für die Web Entwicklung im Front-End, im Back-End und in vernetzten Geräten (IoT),
-- können eine Methoden und Technologiewahl für einen Projektkontext fachlich begründen,
-- können Frameworks und Methoden zur Realisierung von Proof-of-Concepts in einem Projektkontext einsetzen und
-- können die erzielten Ergebnisse fachlich, kritisch einordnen und diskutieren,
+Organisatorisch wäre mir wichtig, keine zu komplexen und abstimmungsintensiven Strukturen zu schaffen, denn mein erklärtes Ziel ist meine wöchentliche Meetingzeit auf max 5 Stunden zu reduzieren :). 
 
-um kompetent in Web Entwicklungsteams mitwirken zu können.
+In der Wahrnehmung der MI-Studierenden und Studierenden anderer Informatik Studiengänge, wäre mir wichtig, dass irgendwo durchschimmert, dass ein Modul Web-Development in der MI einen etwas anderen Charakter hat, als in anderen Studiengängen. Dazu ist bislang meine einzige Idee, dem Frontend Teil ausreichend Gewicht zu geben, da wir hier eine recht stringente Linie mit MCI, Screendesign und Web-Frontend-Dev hätten.
 
-## Teilmodul: Web Frontend Entwicklung
-Die Studierenden kennen wesentliche Konzepte und Technologien des Web-Frontend Developments und können diese anwenden, um eigenständig im Team Web-Frontends zu konzipieren, realisieren und optimieren.
-
-Die Studierenden sind in der Lage ein gegebenes Gestaltungskonzept zu verstehen und zu erweitern, um dies als Web-Frontend umzusetzen.
-
-Die Studierenden kennen Web-Frontend Frameworks und sind in der Lage diese kritisch zu beurteilen und auf Basis der Anforderungen eines konkreten Projekts das optimale Framework Set zu konfektionieren und die Auswahl zu begründen.
-
-Die Studierenden kennen das Zusammenspiel von server- und clientseitigen Komponenten im Bereich des Webs und können Web-Frontends konzipieren und realisieren, die mit serverseitigen Komponenten und Diensten möglichst optimal zusammen arbeiten. Sie können außerdem, bezogen auf eine konkrete Aufgabenstellung, abwägen, welche Funktionalitäten clientseitig und welche serverseitig gelöst werden sollten.
-
-## Teilmodul: Serverseitige Frameworks und Dienste
-
-Die Studentinnen und Studenten kennen wesentliche Frameworks, Dienste und Werkzeuge für die serverseitige Entwicklung von Web Anwendungen und können ausgewählte Frameworks, Dienste und Tools in einem Projektkontext anwenden, anpassen, erweitern und verknüpfen.
-
-Die Kompetenz zur systematischen Entwicklung von Systemen in einem arbeitsteiligen Team wird eingeübt und vertieft. Kenntnisse aus den anderen Teilmodulen des Vertiefungsmoduls werden vertieft und verknüpft und im Rahmen eines konkreten Projektauftrags angewendet.
-
-Die Studierenden sind in der Lage ein Projektbriefing zu durchdringen und daraus einen Projektauftrag abzuleiten und diesen im Team abzuarbeiten.
-
-Den Teilnehmern steht eine Auswahl an Techniken und Frameworks zur Verfügung, aus dem sie die passenden Ansätze begründet auswählen und anwenden können.
-
-Die StudentenInnen sind in der Lage eine komplexe Anwendung im Web über mehrere Endgeräte hinweg zu planen, zu realisieren und zu dokumentieren.
-
-## Teilmodul: Internet of Things
-
-In diesem Teilmodul lernen die Teilnehmer das Gebiet Internet of Things kennen. Dabei liegt ein besonderer Fokus auf der Bedeutung des Web für Applikationen jenseits eines Browsers. Immer mehr Alltagsgegenstände werden mit Technologien angereichert, die eine Dienste-Bereitstellung oder Dienst-Nutzung über das Web ermöglichen (beispielsweise das Steuern von Gegenständen oder das Erfassen von Sensordaten). In diesem Teilmodul werden relevante Konzepte und aktuelle Technologien für das Internet der Dinge diskutiert und in prototypischen Anwendungen erprobt.
-
-Studierende können nach diesem Modul selbstständig Anwendungen für das Internet of Things konzipieren und realisieren, indem Sie
-
-- hardware-nahe Aspekte im Design der Applikation berücksichtigen,
-- eine System-Architektur entwerfen,
-- kriterien-basiert geeignete Technologien zur Realisierung auswählen,
-- eine prototypische Anwendung implementieren,
-- inkrementell-iterativ vorgehen und Projektentscheidungen auf der Grundlage vorliegender Zwischenstände treffen.
+---
