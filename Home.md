@@ -7,3 +7,6 @@ Organisatorisch wäre mir wichtig, keine zu komplexen und abstimmungsintensiven 
 In der Wahrnehmung der MI-Studierenden und Studierenden anderer Informatik Studiengänge, wäre mir wichtig, dass irgendwo durchschimmert, dass ein Modul Web-Development in der MI einen etwas anderen Charakter hat, als in anderen Studiengängen. Dazu ist bislang meine einzige Idee, dem Frontend Teil ausreichend Gewicht zu geben, da wir hier eine recht stringente Linie mit MCI, Screendesign und Web-Frontend-Dev hätten.
 
 ---
+## Genese
+
+[Modulbeschreibung Modulhandbuch MI](https://github.com/th-koeln/mi-bachelor-webdevelopment/wiki/Modulbeschreibung---konzept-v1.0)
