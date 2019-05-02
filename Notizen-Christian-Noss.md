@@ -1,3 +1,3 @@
 ## Orga
 - Issues & Boards
-- JS Debugging
+- JS Debugging // Console.*
