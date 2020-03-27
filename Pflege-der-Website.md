@@ -4,7 +4,7 @@ Mit den verschiedenen Templates für das Layout wird zum Beispiel die Schriftgr�
 #### block-herotext.html
 * Bei diesem Layout ist die Schrift groß und der Text wird somit hervorgehoben. Dieses ist vor allem für kurze und wichtige Textpassagen gut geeignet.
 
-<a href="https://ibb.co/2d4C7Xm"><img src="https://i.ibb.co/gJKfMsH/Screenshot-115.png" alt="Screenshot-115" border="0"></a> 
+<a href="https://ibb.co/S7SYCjf"><img src="https://i.ibb.co/93PK5DZ/Screenshot-120.png" alt="Screenshot-120" border="0"></a>
 
 #### block-simpletext.html
 * Das ist der Standard-Text mit Überschrift. Die Überschrift wird automatisch über den angegebenen title aus dem Front Matter generiert.
@@ -23,7 +23,7 @@ Mit den verschiedenen Templates für das Layout wird zum Beispiel die Schriftgr�
 
 
 ## Front Matter 
-Das Front-Matter muss immer das Erste in der Datei sein und sind zum Beispiel für einen Baustein auf der Startseite so aus:
+Das Front-Matter muss immer das Erste in der Datei sein und sieht zum Beispiel für einen Baustein auf der Startseite so aus:
 ```
 ---
 titel: Prüfung
